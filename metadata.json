@@ -1,0 +1,6 @@
+{
+  "name": "Snakes & Ladders",
+  "description": "An advanced multiplayer Snakes & Ladders game with custom themes, interactive boards, bot players, powerups, and persistent game states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

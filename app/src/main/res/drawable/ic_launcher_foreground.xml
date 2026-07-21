@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Wooden/Golden Ladder leaning diagonally -->
+    <!-- Left Rail -->
+    <path
+        android:pathData="M32,80 L68,28"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeColor="#F59E0B" />
+    <!-- Right Rail -->
+    <path
+        android:pathData="M44,88 L80,36"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeColor="#F59E0B" />
+    
+    <!-- Ladder Rungs -->
+    <path
+        android:pathData="M35,76 L47,84"
+        android:strokeWidth="3"
+        android:strokeColor="#D97706" />
+    <path
+        android:pathData="M41,67 L53,75"
+        android:strokeWidth="3"
+        android:strokeColor="#D97706" />
+    <path
+        android:pathData="M47,58 L59,66"
+        android:strokeWidth="3"
+        android:strokeColor="#D97706" />
+    <path
+        android:pathData="M53,49 L65,57"
+        android:strokeWidth="3"
+        android:strokeColor="#D97706" />
+    <path
+        android:pathData="M59,40 L71,48"
+        android:strokeWidth="3"
+        android:strokeColor="#D97706" />
+    
+    <!-- Wavy Snake wrapping around the ladder -->
+    <!-- Snake Body -->
+    <path
+        android:pathData="M24,32 C36,24 44,48 56,44 C68,40 58,68 70,64 C82,60 72,84 84,80"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#10B981" />
+    
+    <!-- Snake Underbelly / Details (dotted line on back) -->
+    <path
+        android:pathData="M24,32 C36,24 44,48 56,44 C68,40 58,68 70,64 C82,60 72,84 84,80"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeColor="#34D399" />
+        
+    <!-- Snake Head (at cell 24,32) -->
+    <path
+        android:pathData="M24,32 M21,30 L27,30 L24,36 Z"
+        android:fillColor="#059669" />
+        
+    <!-- Snake Red Tongue -->
+    <path
+        android:pathData="M24,30 L24,25 L23,24 M24,25 L25,24"
+        android:strokeWidth="1"
+        android:strokeColor="#EF4444" />
+        
+    <!-- Tiny Snake Eyes -->
+    <path
+        android:pathData="M23,32 A1,1 0 1,1 23,31.9 M25,32 A1,1 0 1,1 25,31.9"
+        android:fillColor="#FFFFFF" />
+</vector>
